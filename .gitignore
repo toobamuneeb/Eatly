@@ -1,0 +1,94 @@
+# Learn more: https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# =========================
+# Dependencies
+# =========================
+node_modules/
+package-lock.json
+yarn.lock
+
+# =========================
+# Expo
+# =========================
+.expo/
+dist/
+web-build/
+.expo-shared/
+expo-env.d.ts
+
+# =========================
+# Native (Android & iOS)
+# =========================
+# Android
+/android/.gradle/
+/android/app/build/
+/android/build/
+/android/local.properties
+/android/*.keystore
+/android/*.jks
+
+# iOS
+/ios/Pods/
+/ios/build/
+/ios/*.xcodeproj/project.xcworkspace/
+/ios/*.xcworkspace
+/ios/*.xcuserstate
+/ios/*.xcuserdatad
+/ios/*.pbxuser
+/ios/*.mode1v3
+/ios/*.mode2v3
+
+# Native signing & provisioning
+*.keystore
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# =========================
+# Metro
+# =========================
+.metro-health-check*
+
+# =========================
+# Logs & Debug
+# =========================
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.log
+
+# =========================
+# Environment & Config
+# =========================
+.env
+.env*.local
+.envrc
+.credentials/
+google-services.json
+GoogleService-Info.plist
+
+# =========================
+# OS & Editor Files
+# =========================
+.DS_Store
+Thumbs.db
+*.pem
+.idea/
+.vscode/
+*.swp
+
+# =========================
+# TypeScript
+# =========================
+*.tsbuildinfo
+
+# =========================
+# Misc. Build Artifacts
+# =========================
+.vercel
+.tmp/
+.cache/
+coverage/
